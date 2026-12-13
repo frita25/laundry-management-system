@@ -18,7 +18,7 @@ let customers = JSON.parse(
 const customerForm = document.getElementById("customerForm");
 const customerTable = document.getElementById("customerTable");
 
-// Menyimpan data pelanggan
+// Menyimpan data pelanggan dan memperbarui penyimpanan aplikasi
 function saveCustomers() {
     localStorage.setItem("customers", JSON.stringify(customers));
 }
