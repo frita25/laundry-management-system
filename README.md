@@ -25,5 +25,3 @@ Laundry Management System merupakan aplikasi berbasis web sederhana yang digunak
 
 ## Tujuan
 Membantu pengelolaan data pelanggan, transaksi cucian, dan pemantauan status pengerjaan laundry secara terstruktur.
-
-Catatan: Aplikasi Laundry Management System telah diperbarui.
