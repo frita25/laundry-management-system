@@ -1,7 +1,11 @@
 
 // =====================================
 // LAUNDRY MANAGEMENT SYSTEM
+<<<<<<< HEAD
 // FITUR PELANGGAN, TRANSAKSI, DAN STATUS CUCIAN
+=======
+// FITUR PELANGGAN DAN TRANSAKSI
+>>>>>>> main
 // =====================================
 
 
@@ -19,6 +23,7 @@ const customerForm = document.getElementById("customerForm");
 const customerTable = document.getElementById("customerTable");
 
 // Menyimpan data pelanggan dan memperbarui penyimpanan aplikasi
+// Menyimpan data pelanggan ke localStorage pada versi utama
 function saveCustomers() {
     localStorage.setItem("customers", JSON.stringify(customers));
 }
