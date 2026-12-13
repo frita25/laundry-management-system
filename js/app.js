@@ -1,11 +1,8 @@
 
 // =====================================
 // LAUNDRY MANAGEMENT SYSTEM
-<<<<<<< HEAD
 // FITUR PELANGGAN, TRANSAKSI, DAN STATUS CUCIAN
-=======
 // FITUR PELANGGAN DAN TRANSAKSI
->>>>>>> main
 // =====================================
 
 
