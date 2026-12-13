@@ -1,4 +1,3 @@
-
 // =====================================
 // LAUNDRY MANAGEMENT SYSTEM
 // FITUR PELANGGAN, TRANSAKSI, DAN STATUS CUCIAN
@@ -9,6 +8,13 @@
 // =====================================
 // 1. FITUR DATA PELANGGAN
 // =====================================
+
+// Mengambil konfigurasi aplikasi
+const appConfig = window.APP_CONFIG;
+
+console.log("Environment:", appConfig.environment);
+console.log("Nama Aplikasi:", appConfig.appName);
+console.log("Debug Mode:", appConfig.debug);
 
 // Mengambil data pelanggan dari localStorage
 let customers = JSON.parse(

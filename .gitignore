@@ -1,0 +1,14 @@
+
+# Environment dan file rahasia
+.env
+.env.*
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Folder dependency
+node_modules/
+
+# File log
+*.log
