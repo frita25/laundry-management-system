@@ -1,4 +1,14 @@
 
+// =====================================
+// LAUNDRY MANAGEMENT SYSTEM
+// FITUR PELANGGAN DAN TRANSAKSI
+// =====================================
+
+
+// =====================================
+// 1. FITUR DATA PELANGGAN
+// =====================================
+
 // Mengambil data pelanggan dari localStorage
 let customers = JSON.parse(
     localStorage.getItem("customers")
@@ -8,7 +18,7 @@ let customers = JSON.parse(
 const customerForm = document.getElementById("customerForm");
 const customerTable = document.getElementById("customerTable");
 
-// Menyimpan data pelanggan
+// Menyimpan data pelanggan ke localStorage pada versi utama
 function saveCustomers() {
     localStorage.setItem("customers", JSON.stringify(customers));
 }
