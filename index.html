@@ -9,6 +9,7 @@
 </head>
 <body>
 
+    <!-- HEADER -->
     <header class="header">
         <div class="container">
             <h1>Laundry Management System</h1>
@@ -17,11 +18,14 @@
     </header>
 
     <main class="container">
+
+        <!-- DASHBOARD -->
         <section class="welcome">
             <h2>Dashboard Laundry</h2>
             <p>Selamat datang di aplikasi manajemen laundry.</p>
         </section>
 
+        <!-- FORM DATA PELANGGAN -->
         <section class="card">
             <h2>Data Pelanggan</h2>
             <p class="description">
@@ -64,6 +68,7 @@
             </form>
         </section>
 
+        <!-- DAFTAR PELANGGAN -->
         <section class="card">
             <h2>Daftar Pelanggan</h2>
 
@@ -78,6 +83,7 @@
                             <th>Aksi</th>
                         </tr>
                     </thead>
+
                     <tbody id="customerTable">
                         <tr>
                             <td colspan="5" class="empty">
@@ -88,12 +94,102 @@
                 </table>
             </div>
         </section>
+
+        <!-- FORM TRANSAKSI LAUNDRY -->
+        <section class="card">
+            <h2>Transaksi Laundry</h2>
+            <p class="description">
+                Tambahkan transaksi laundry berdasarkan data pelanggan.
+            </p>
+
+            <form id="transactionForm">
+
+                <div class="form-group">
+                    <label for="transactionCustomer">Pilih Pelanggan</label>
+                    <select id="transactionCustomer" required>
+                        <option value="">Pilih pelanggan</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="serviceType">Jenis Layanan</label>
+                    <select id="serviceType" required>
+                        <option value="">Pilih layanan</option>
+                        <option value="Cuci Kering">Cuci Kering - Rp5.000/kg</option>
+                        <option value="Cuci Setrika">Cuci Setrika - Rp7.000/kg</option>
+                        <option value="Setrika Saja">Setrika Saja - Rp4.000/kg</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="laundryWeight">Berat Cucian (kg)</label>
+                    <input
+                        type="number"
+                        id="laundryWeight"
+                        min="0.1"
+                        step="0.1"
+                        placeholder="Masukkan berat cucian"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="totalPrice">Total Harga</label>
+                    <input
+                        type="text"
+                        id="totalPrice"
+                        placeholder="Total harga akan muncul otomatis"
+                        readonly
+                    >
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Simpan Transaksi
+                </button>
+            </form>
+        </section>
+
+        <!-- DAFTAR TRANSAKSI -->
+        <section class="card">
+            <h2>Daftar Transaksi dan Status Cucian</h2>
+            <p class="description">
+                Lihat transaksi dan perbarui status pengerjaan laundry.
+            </p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>ID Transaksi</th>
+                            <th>Pelanggan</th>
+                            <th>Layanan</th>
+                            <th>Berat</th>
+                            <th>Total</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="transactionTable">
+                        <tr>
+                            <td colspan="8" class="empty">
+                                Belum ada transaksi.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
     </main>
 
+    <!-- FOOTER -->
     <footer>
         <p>Laundry Management System &copy; 2026</p>
     </footer>
 
     <script src="js/app.js"></script>
+
 </body>
 </html>

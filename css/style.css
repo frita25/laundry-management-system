@@ -149,3 +149,51 @@ footer {
     padding: 20px;
     color: #777;
 }
+
+
+/* PERBAIKAN DROPDOWN FORM */
+#transactionForm select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+}
+
+/* PERBAIKAN INPUT BERAT DAN TOTAL HARGA */
+#transactionForm input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* PERBAIKAN TOMBOL UBAH STATUS */
+.table-wrapper .btn-status {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: auto;
+    min-width: 100px;
+    padding: 9px 12px;
+    background-color: #176b87;
+    color: #fff !important;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.table-wrapper .btn-status:hover {
+    background-color: #12546b;
+}
+
+/* MEMBERI RUANG PADA KOLOM AKSI */
+#transactionTable td:last-child {
+    min-width: 120px;
+    text-align: center;
+}
